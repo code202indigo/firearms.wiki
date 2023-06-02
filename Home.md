@@ -13,4 +13,7 @@ Its recommended you read these pages first.
 * Herbs and Mixing Herbs
 
 ## Credits
-All credits go to Code202 (Indi). Thanks for playing with my mod :3
+All credits go to Code202 (Indi).
+Some textures were sourced online. Most are my own.
+All models are made by me.
+Thanks for playing with my mod :3
