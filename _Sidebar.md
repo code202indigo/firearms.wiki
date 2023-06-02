@@ -14,8 +14,8 @@
 ### Cosmetics
 * Nothing here
 
-### Blocks
+## Blocks
 * Nothing here
 
-### Entities
+## Entities
 * Nothing here
