@@ -8,7 +8,7 @@ In total, this mod adds 63 new items, including weapons, crafting materials, blo
 ## Getting started
 Its recommended you read these pages first.
 
-* [Advanced Crafting Table](https://github.com/code202indigo/firearms/wiki/Advanced_Crafting_Table)
+* [Advanced Crafting Table](https://github.com/code202indigo/firearms/wiki/Advanced-Crafting-Table)
 * Flintlock Firearms
 * Herbs and Mixing Herbs
 
