@@ -2,20 +2,20 @@
 
 ## Items
 
-# Firearms
+### Firearms
 * Nothing here
 
-# Ammo types
+### Ammo types
 * Nothing here
 
-# Crafting materials
+### Crafting materials
 * Nothing here
 
-# Cosmetics
+### Cosmetics
 * Nothing here
 
-## Blocks
+### Blocks
 * Nothing here
 
-## Entities
+### Entities
 * Nothing here
