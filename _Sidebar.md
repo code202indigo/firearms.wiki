@@ -19,3 +19,6 @@
 
 ## Entities
 * Nothing here
+
+## Mechanics
+* Nothing here
