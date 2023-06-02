@@ -17,7 +17,7 @@ Give command: `function firearms:give/flintlock_pistol`
 * [Copper Bullets](https://github.com/code202indigo/firearms/wiki/Copper-Bullets)
 
 ## Obtaining
-The **Flintlock Pistol** generates in mineshaft minecart chests, dungeon chests, and more commonly in buried treasure. The spawn chances are ~1/5 for both mineshaft chests and dungeon chests, and ~2/3 for buried treasure. Therefore, the fastest way of obtaining these weapons is by locating a buried treasure through the use of a treasure map.
+The **Flintlock Pistol** generates in mineshaft minecart chests, dungeon chests, and more commonly in buried treasure. The spawn chances are ~1/5 for both mineshaft chests and dungeon chests, and ~2/3 for buried treasure. Therefore, the fastest way of obtaining this weapon is by locating a buried treasure through the use of a treasure map.
 
 ## Usage
 **Copper bullets** are required for this firearm. Right click to shoot. Can be shot infinitely (and without loss of durability) in Creative mode.
