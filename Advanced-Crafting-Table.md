@@ -1,4 +1,3 @@
-# Advanced Crafting Table
 ![img](https://i.imgur.com/fGs0QXP.png)
 
 The **Advanced Crafting Table** is used for crafting all items in the mod. It does not craft normal items.
