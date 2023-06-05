@@ -1,3 +1,5 @@
+# NOT EVEN CLOSE TO FINISHED BTW!!! SORRY :3
+
 ![Logo](https://i.imgur.com/CoiCp1A.png)
 ## Welcome to the Firearms Wiki!
 
