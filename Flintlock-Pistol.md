@@ -13,7 +13,7 @@ ID: `flintlock_pistol`
 
 Give command: `function firearms:give/flintlock_pistol`
 
-### Items referenced in this article
+### See also
 * [Copper Bullets](https://github.com/code202indigo/firearms/wiki/Copper-Bullets)
 
 ## Obtaining
