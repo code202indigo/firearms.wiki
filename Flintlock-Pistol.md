@@ -24,8 +24,8 @@ The **Flintlock Pistol** generates in mineshaft minecart chests, dungeon chests,
 
 ## Statistics
 
-When dead-eyed:
-* +16.6% damage
+Dead-eye damage bonus:
+* +16.6%
 
 Damage falloff:
 * This firearm has no damage falloff
